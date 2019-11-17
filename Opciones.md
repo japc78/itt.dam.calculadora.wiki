@@ -1,0 +1,21 @@
+# Opciones
+
+## Boton CE.
+Resetea la calculadora. Borra el historial y la operación que se está realizando en ese momento.
+
+![Opción - Boton CE](img/img-opt-00.gif)
+
+## Botón retroceder `<`
+Borra digito a digito el último caracter el número introducido.
+
+![Opción - Botón retroceder](img/img-opt-01.gif)
+
+## Botón negativo/positivo `±`
+Cambia a negativo o positivo el numero introducido o mostrado en pantalla.
+
+![Opción - Botón negativo/positivo](img/img-opt-02.gif)
+
+## Botón añadir decimal.
+Añade la puntuación para añadir decimales.
+
+![Opción - Botón decimal](img/img-opt-03.gif)
