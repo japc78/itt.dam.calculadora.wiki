@@ -12,6 +12,6 @@ Enlaces:
 - [Home](https://github.com/japc78/itt.dam.calculadora/wiki)
 - [Suma](https://github.com/japc78/itt.dam.calculadora/wiki/Suma)
 - [Resta](https://github.com/japc78/itt.dam.calculadora/wiki/Resta)
-- [Multiplicación](https://github.com/japc78/itt.dam.calculadora/wiki/Multiplicacion) 
-- [División](https://github.com/japc78/itt.dam.calculadora/wiki/Division)
+- [Multiplicación](https://github.com/japc78/itt.dam.calculadora/wiki/Multiplicación) 
+- [División](https://github.com/japc78/itt.dam.calculadora/wiki/División)
 - [Opciones](https://github.com/japc78/itt.dam.calculadora/wiki/Opciones)
