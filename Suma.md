@@ -15,5 +15,4 @@ Introduce el número a sumar, a continuación haz click en el botón suma `+`, y
 
 
 Enlaces:
-[Home](Home.md)
-
+[Home](https://github.com/japc78/itt.dam.calculadora/wiki)
