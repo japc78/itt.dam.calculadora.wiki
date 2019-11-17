@@ -17,6 +17,7 @@ Introduce el número a restar, a continuación haz click en el botón resta `-`,
 Enlaces:
 [Home](https://github.com/japc78/itt.dam.calculadora/wiki)
 [Suma](https://github.com/japc78/itt.dam.calculadora/wiki/Suma)
-[División](https://github.com/japc78/itt.dam.calculadora/wiki/Division)
 [Multiplicación](https://github.com/japc78/itt.dam.calculadora/wiki/Multiplicacion)
+[División](https://github.com/japc78/itt.dam.calculadora/wiki/Division)
+
 
