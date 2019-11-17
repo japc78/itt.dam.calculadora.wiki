@@ -1,9 +1,9 @@
 # Calculadora, We are the Robots! :rocket: :space_invader:
 
 Welcome to the itt.dam.calculadora wiki!
-Este es un proyecto del la asignatura de **Desarrollo de interfaces** curso de **Desarrollo de Aplicaciones multiplataforma** del **Instituto tecnológio Telefónica**.
+Proyecto del la asignatura de **Desarrollo de interfaces** curso de **Desarrollo de Aplicaciones multiplataforma** del **Instituto tecnológio Telefónica**.
 
-La calculadora realiza las operaciones básicas, sumar, restar, multiplicar y dividir números enteros y decimales (negatívos y positivos).  
+Calculadora que realiza las operaciones básicas, sumar, restar, multiplicar y dividir números enteros y decimales (negatívos y positivos). Se acompaña con un pequeño logín y muestra un perfil de usuario.  
 
 
 ![Imagen principal de la calculadora](img/img01.png)
