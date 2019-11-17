@@ -14,7 +14,8 @@ Introduce el número a dividir, a continuación haz click en el botón dividir `
 ![Operacion - dividir](img/img-div-02.gif)
 
 Enlaces:
-[Home](https://github.com/japc78/itt.dam.calculadora/wiki)
-[Resta](https://github.com/japc78/itt.dam.calculadora/wiki/Resta)
-[Multiplicación](https://github.com/japc78/itt.dam.calculadora/wiki/Multiplicacion)
-[División](https://github.com/japc78/itt.dam.calculadora/wiki/Division)
+- [Home](https://github.com/japc78/itt.dam.calculadora/wiki)
+- [Resta](https://github.com/japc78/itt.dam.calculadora/wiki/Resta)
+- [Multiplicación](https://github.com/japc78/itt.dam.calculadora/wiki/Multiplicacion)
+- [División](https://github.com/japc78/itt.dam.calculadora/wiki/Division)
+- [Opciones](https://github.com/japc78/itt.dam.calculadora/wiki/Opciones)

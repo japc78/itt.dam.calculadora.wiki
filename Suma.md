@@ -15,7 +15,9 @@ Introduce el número a sumar, a continuación haz click en el botón suma `+`, y
 
 
 Enlaces:
-[Home](https://github.com/japc78/itt.dam.calculadora/wiki)
-[Resta](https://github.com/japc78/itt.dam.calculadora/wiki/Resta)
-[Multiplicación](https://github.com/japc78/itt.dam.calculadora/wiki/Multiplicacion)
-[División](https://github.com/japc78/itt.dam.calculadora/wiki/Division)
+- [Home](https://github.com/japc78/itt.dam.calculadora/wiki)
+- [Resta](https://github.com/japc78/itt.dam.calculadora/wiki/Resta)
+- [Multiplicación](https://github.com/japc78/itt.dam.calculadora/wiki/Multiplicacion)
+- [División](https://github.com/japc78/itt.dam.calculadora/wiki/Division)
+- [Opciones](https://github.com/japc78/itt.dam.calculadora/wiki/Opciones)
+

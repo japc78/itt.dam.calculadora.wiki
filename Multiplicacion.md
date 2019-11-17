@@ -15,7 +15,8 @@ Introduce el número a multiplicarr, a continuación haz click en el botón mult
 
 
 Enlaces:
-[Home](https://github.com/japc78/itt.dam.calculadora/wiki)
-[Suma](https://github.com/japc78/itt.dam.calculadora/wiki/Suma)
-[Resta](https://github.com/japc78/itt.dam.calculadora/wiki/Resta)
-[División](https://github.com/japc78/itt.dam.calculadora/wiki/Division)
+- [Home](https://github.com/japc78/itt.dam.calculadora/wiki)
+- [Suma](https://github.com/japc78/itt.dam.calculadora/wiki/Suma)
+- [Resta](https://github.com/japc78/itt.dam.calculadora/wiki/Resta)
+- [División](https://github.com/japc78/itt.dam.calculadora/wiki/Division)
+- [Opciones](https://github.com/japc78/itt.dam.calculadora/wiki/Opciones)
