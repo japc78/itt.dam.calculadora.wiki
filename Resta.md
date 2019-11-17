@@ -3,12 +3,12 @@ Para restar, simplemente introduce el primer número a través del teclado de la
 
 ![Operacion - Resta](img/img-res-00.gif)
 
-### Retas consecutivas
+## Retas consecutivas
 Introduce el número a restar, a continuación haz click en el botón resta `-`,  introduce el segundo número, y vuelve a pulsar el botón resta `-`, y así sucesivamente.
 
 ![Operacion - Resta](img/img-res-01.gif)
 
-### Restar el valor igual o resultante.
+## Restar el valor igual o resultante.
 Introduce el número a restar, a continuación haz click en el botón resta `-`, y a continuacion  `=`, vuelve a repetir `-` y `=`.
 
 ![Operacion - Resta](img/img-res-02.gif)

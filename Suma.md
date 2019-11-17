@@ -3,12 +3,12 @@ Para sumar, simplemente introduce el primer número a través del teclado de la 
 
 ![Operacion - Suma](img/img-sum-00.gif)
 
-### Sumas consecutivas
+## Sumas consecutivas
 Introduce el número a sumar, a continuación haz click en el botón suma `+`,  introduce el segundo número, y vuelve a pulsar el botón suma `+`, y así sucesivamente.
 
 ![Operacion - Suma](img/img-sum-01.gif)
 
-### Sumar el valor igual o resultante.
+## Sumar el valor igual o resultante.
 Introduce el número a sumar, a continuación haz click en el botón suma `+`, y a continuacion  `=`, vuelve a repetir `+` y `=`.
 
 ![Operacion - Suma](img/img-sum-02.gif)

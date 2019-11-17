@@ -3,12 +3,12 @@ Para multiplicar, simplemente introduce el primer número a través del teclado 
 
 ![Operacion - multiplicar](img/img-mul-00.gif)
 
-### Multiplicaciones consecutivas
+## Multiplicaciones consecutivas
 Introduce el número a multiplicar, a continuación haz click en el botón multiplicar `x`,  introduce el segundo número, y vuelve a pulsar el botón multiplicar `x`, y así sucesivamente.
 
 ![Operacion - multiplicar](img/img-mul-01.gif)
 
-### Multiplicar por el valor igual o resultante.
+## Multiplicar por el valor igual o resultante.
 Introduce el número a multiplicarr, a continuación haz click en el botón multiplicar `x`, y a continuacion  `=`, vuelve a repetir `x` y `=`.
 
 ![Operacion - multiplicar](img/img-mul-02.gif)
