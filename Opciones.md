@@ -19,3 +19,10 @@ Cambia a negativo o positivo el numero introducido o mostrado en pantalla.
 Añade la puntuación para añadir decimales.
 
 ![Opción - Botón decimal](img/img-opt-03.gif)
+
+## Botón Robot. ![Robot](img/avatar.png) y Go -> Login.
+Muestra el perfil del usuario si esta logueado, sino muestra un mensaje de funcionalidad no disponible. 
+
+Inicio de sesion del usuario, contraseña: `bender`.
+
+![Opción - Botón decimal](img/img-opt-04.gif)
